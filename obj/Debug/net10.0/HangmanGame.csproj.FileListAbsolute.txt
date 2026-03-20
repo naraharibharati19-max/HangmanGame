@@ -1,0 +1,14 @@
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\obj\Debug\net10.0\HangmanGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\obj\Debug\net10.0\HangmanGame.AssemblyInfoInputs.cache
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\obj\Debug\net10.0\HangmanGame.AssemblyInfo.cs
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\obj\Debug\net10.0\HangmanGame.csproj.CoreCompileInputs.cache
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\bin\Debug\net10.0\HangmanGame.exe
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\bin\Debug\net10.0\HangmanGame.deps.json
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\bin\Debug\net10.0\HangmanGame.runtimeconfig.json
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\bin\Debug\net10.0\HangmanGame.dll
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\bin\Debug\net10.0\HangmanGame.pdb
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\obj\Debug\net10.0\HangmanGame.dll
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\obj\Debug\net10.0\refint\HangmanGame.dll
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\obj\Debug\net10.0\HangmanGame.pdb
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\obj\Debug\net10.0\HangmanGame.genruntimeconfig.cache
+C:\Users\srini\RiderProjects\ConsoleApp1\HangmanGame\obj\Debug\net10.0\ref\HangmanGame.dll
